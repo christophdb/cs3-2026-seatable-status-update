@@ -271,5 +271,5 @@ More Info about the releases at https://seatable.com/blog
 
 ![w:300px](./img/qrcode.png)
 
-- online: https://christophdb.github.io/cs3-2026-seatable-status-update/.
+- online: https://christophdb.github.io/cs3-2026-seatable-status-update/
 - pdf: https://github.com/christophdb/cs3-2026-seatable-status-update/blob/main/Slides.pdf
